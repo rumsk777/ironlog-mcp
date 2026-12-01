@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.ironlog/fitness-tools",
+  "title": "IronLog — Дневник тренировок и 7 калькуляторов",
+  "description": "Дневник тренировок IronLog: 7 калькуляторов (1ПМ, КБЖУ, блины, DOTS, СКФ), гайды и ИИ-агент.",
+  "websiteUrl": "https://ironlog.ru/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ironlog.ru/mcp"
+    }
+  ]
+}
